@@ -395,7 +395,7 @@ export function LoginPage({ onAuthenticated }) {
                         type="text"
                         autoComplete="name"
                         enterKeyHint="next"
-                        placeholder="Ayan Habib"
+                        placeholder="Muhammad Ali"
                         required
                         value={fullName}
                         onChange={(e) => setFullName(e.target.value)}
