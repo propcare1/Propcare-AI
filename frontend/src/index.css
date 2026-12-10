@@ -69,6 +69,34 @@ body {
   font-weight: 500;
 }
 
+.auth-input {
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.auth-input:focus-visible {
+  border-color: #0284c7;
+  box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.14);
+  outline: none;
+}
+
+.auth-hero-gradient {
+  background: linear-gradient(135deg, #071538 0%, #0b1e4d 45%, #12337d 80%, #0369a1 100%);
+  background-size: 160% 160%;
+  @media (prefers-reduced-motion: no-preference) {
+    animation: auth-gradient-shift 14s ease infinite;
+  }
+}
+
+@keyframes auth-gradient-shift {
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
 @keyframes marquee {
   from {
     transform: translateX(0);

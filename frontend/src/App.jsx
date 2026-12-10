@@ -213,7 +213,7 @@ export default function App() {
       <div className="flex min-h-screen items-center justify-center bg-[#F4F7FB] text-[#0B1E4D]">
         <div className="flex items-center gap-2 text-xs font-medium text-slate-600">
           <Loader2 className="h-4 w-4 animate-spin text-[#0284C7]" aria-hidden="true" />
-          Checking Supabase session...
+          Loading...
         </div>
       </div>
     )
