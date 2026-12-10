@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react'
 import { AlertCircle, ArrowLeft, CheckCircle2, Eye, EyeOff, Loader2 } from 'lucide-react'
-import { AuthPropertyVisual } from '@/components/AuthPropertyVisual'
+import { AuthPropertyVisual } from '@/components/auth/AuthPropertyVisual'
 import { BorderBeam } from '@/components/ui/border-beam'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent } from '@/components/ui/card'
